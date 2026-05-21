@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Walyx — SMS Opt-In & Privacy Disclosure</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    background: #fff;
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; margin-bottom: 8px; color: #111; }
+  .subtitle { color: #6b7280; font-size: 14px; margin-bottom: 24px; }
+  blockquote {
+    border-left: 3px solid #2563eb;
+    background: #f8fafc;
+    margin: 12px 0;
+    padding: 12px 16px;
+    color: #1f2937;
+    font-style: italic;
+  }
+  code {
+    background: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+  ul { padding-left: 24px; }
+  li { margin: 6px 0; }
+  hr { border: none; border-top: 1px solid #e5e7eb; margin: 32px 0; }
+  footer {
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Walyx — SMS Opt-In &amp; Privacy Disclosure</h1>
+<p class="subtitle">Last updated: May 20, 2026</p>
+
+<p>
+  Walyx is a restaurant ordering platform. When customers call a Walyx-powered
+  restaurant, our voice agent takes their order over the phone and offers to
+  text them a Stripe payment link so they can complete payment for the order
+  they just placed.
+</p>
+
+<h2>How customers opt in</h2>
+<p>During the call, our voice agent asks:</p>
+<blockquote>"What's the best number to text the payment link to?"</blockquote>
+<p>
+  The customer's verbal response is treated as opt-in consent to receive one
+  transactional SMS — the payment link for the order they placed during the
+  same call.
+</p>
+
+<h2>What we send</h2>
+<ul>
+  <li>
+    <strong>One</strong> transactional SMS per order, containing a Stripe
+    Checkout URL.
+  </li>
+  <li>The message reads:</li>
+</ul>
+<blockquote>
+  Walyx: Tap to pay for your order (USD 28.97):
+  https://checkout.stripe.com/c/pay/&hellip;<br>
+  Reply STOP to opt out.
+</blockquote>
+
+<h2>What we do NOT send</h2>
+<ul>
+  <li>No marketing or promotional content.</li>
+  <li>No newsletters, loyalty pushes, drip campaigns, or repeat messages.</li>
+  <li>We do not share, sell, or rent customer phone numbers.</li>
+</ul>
+
+<h2>Opting out</h2>
+<p>
+  Customers can reply <code>STOP</code> at any time to opt out — all future
+  messages cease immediately. Replying <code>HELP</code> returns support
+  contact information.
+</p>
+
+<h2>Frequency</h2>
+<p>
+  At most one SMS per order placed. Customers with no active order receive
+  no messages.
+</p>
+
+<h2>Data &amp; security</h2>
+<p>
+  Phone numbers collected during a Walyx call are used solely to deliver the
+  payment link associated with that call. Numbers are stored in our database
+  alongside the customer's order record for support and refund purposes.
+  We do not sell phone numbers, and we do not use them for any purpose other
+  than the order they were collected for.
+</p>
+
+<h2>Cost</h2>
+<p>
+  Standard message and data rates may apply, charged by the customer's mobile
+  carrier. Walyx does not charge customers for the SMS itself.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy: <a href="mailto:support@walyx.com">support@walyx.com</a>
+</p>
+
+<hr>
+<footer>
+  &copy; 2026 Walyx. This page exists to satisfy U.S. carrier &amp; Twilio
+  toll-free verification requirements for transactional SMS opt-in disclosure.
+</footer>
+
+</body>
+</html>
